@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="774" viewBox="0 0 1440 774" style="font-family:'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif; background:#FFFFFF;">
+  <defs>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.2" markerHeight="6.2" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.2" markerHeight="6.2" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2B5B9E"/>
+    </marker>
+    <marker id="arrow-blue-sm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.0" markerHeight="5.0" orient="auto-start-reverse">
+      <path d="M 1 1.8 L 9 5 L 1 8.2 z" fill="#2B5B9E"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.2" markerHeight="6.2" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2A8C82"/>
+    </marker>
+    
+  </defs>
+  <rect x="0" y="0" width="1440" height="774" fill="#FFFFFF"/>
+  <rect x="36.0" y="24.0" width="64.0" height="3.5" rx="1.8" ry="1.8" fill="#1B3A6B" stroke="none"/>
+  <text x="36.0" y="56.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#0F172A">单条工业问答六步确定性裁决机理：实体消歧、8K 跨度定位与 Z3 数学证明协同拦错</text>
+  <text x="36.0" y="82.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="13" font-weight="400" fill="#475569">以同壳反极性兄弟型号 X20DO9322（源型 24V / Source 24V）vs X20DO9321（汇型混用）为例，全链路杜绝参数串台与无据造句</text>
+  <rect x="1179.6" y="26.0" width="224.4" height="27.0" rx="13.5" ry="13.5" fill="#E8F6F4" stroke="#BCE3DD" stroke-width="1.0"/>
+  <text x="1291.8" y="43.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#1F736B">Pure Vector SVG · 六步裁决机理</text>
+  <line x1="36.0" y1="100.0" x2="1404.0" y2="100.0" stroke="#E2E8F0" stroke-width="1.0" stroke-linecap="round"/>
+  <rect x="36.0" y="114.0" width="1368.0" height="610.0" rx="8.0" ry="8.0" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.0"/>
+  <rect x="54.0" y="128.0" width="21.0" height="21.0" rx="5.0" ry="5.0" fill="#1B3A6B" stroke="none"/>
+  <text x="64.5" y="143.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">A</text>
+  <text x="83.0" y="143.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">从文档切分到审计落盘的 6 步确定性判定全链路</text>
+  <text x="1386.0" y="142.5" text-anchor="end" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8">Pure Vector SVG · Neuro-Symbolic Pipeline</text>
+  <text x="54.0" y="165.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.6" font-weight="600" fill="#334155">L1 表槽锁 + L2 8K 跨度拦截 0.18 串台项 + D1-1 强升 L3 + Z3 数学 SAT 证明，确保任一核心单元无据即拒答</text>
+  <line x1="54.0" y1="175.0" x2="1386.0" y2="175.0" stroke="#F1F5F9" stroke-width="1.0" stroke-linecap="round"/>
+  <rect x="54.0" y="190.0" width="202.0" height="516.0" rx="10.0" ry="10.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.25"/>
+  <circle cx="77.0" cy="217.0" r="12" fill="#1B3A6B"/>
+  <text x="77.0" y="221.3" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="96.0" y="221.3" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="700" fill="#0F172A">实体锁定与切分</text>
+  <line x1="257.5" y1="448.0" x2="270.5" y2="448.0" stroke="#0F172A" stroke-width="1.35" stroke-linecap="round" marker-end="url(#arrow-dark)"/>
+  <rect x="274.0" y="190.0" width="190.0" height="516.0" rx="10.0" ry="10.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.25"/>
+  <circle cx="297.0" cy="217.0" r="12" fill="#2B5B9E"/>
+  <text x="297.0" y="221.3" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="316.0" y="221.3" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="700" fill="#0F172A">双路编码与召回</text>
+  <line x1="465.5" y1="448.0" x2="478.5" y2="448.0" stroke="#0F172A" stroke-width="1.35" stroke-linecap="round" marker-end="url(#arrow-dark)"/>
+  <rect x="482.0" y="190.0" width="206.0" height="516.0" rx="10.0" ry="10.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.25"/>
+  <circle cx="505.0" cy="217.0" r="12" fill="#2B5B9E"/>
+  <text x="505.0" y="221.3" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="524.0" y="215.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.6" font-weight="700" fill="#0F172A">L1 确定性与</text>
+  <text x="524.0" y="230.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.6" font-weight="700" fill="#0F172A">表槽对齐</text>
+  <line x1="689.5" y1="448.0" x2="702.5" y2="448.0" stroke="#0F172A" stroke-width="1.35" stroke-linecap="round" marker-end="url(#arrow-dark)"/>
+  <rect x="706.0" y="190.0" width="218.0" height="516.0" rx="10.0" ry="10.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.25"/>
+  <circle cx="729.0" cy="217.0" r="12" fill="#2B5B9E"/>
+  <text x="729.0" y="221.3" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="748.0" y="215.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.6" font-weight="700" fill="#0F172A">L2 8K 跨度</text>
+  <text x="748.0" y="230.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.6" font-weight="700" fill="#0F172A">过滤与强升</text>
+  <line x1="925.5" y1="448.0" x2="938.5" y2="448.0" stroke="#0F172A" stroke-width="1.35" stroke-linecap="round" marker-end="url(#arrow-dark)"/>
+  <rect x="942.0" y="190.0" width="224.0" height="516.0" rx="10.0" ry="10.0" fill="#FFFFFF" stroke="#BCE3DD" stroke-width="1.25"/>
+  <circle cx="965.0" cy="217.0" r="12" fill="#1F736B"/>
+  <text x="965.0" y="221.3" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">5</text>
+  <text x="984.0" y="215.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.6" font-weight="700" fill="#0F172A">L3 逐单元裁判</text>
+  <text x="984.0" y="230.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.6" font-weight="700" fill="#0F172A">与 Z3 约束</text>
+  <line x1="1167.5" y1="448.0" x2="1180.5" y2="448.0" stroke="#0F172A" stroke-width="1.35" stroke-linecap="round" marker-end="url(#arrow-dark)"/>
+  <rect x="1184.0" y="190.0" width="202.0" height="516.0" rx="10.0" ry="10.0" fill="#FFFFFF" stroke="#BCE3DD" stroke-width="1.25"/>
+  <circle cx="1207.0" cy="217.0" r="12" fill="#1F736B"/>
+  <text x="1207.0" y="221.3" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">6</text>
+  <text x="1226.0" y="215.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.6" font-weight="700" fill="#0F172A">证据汇聚与</text>
+  <text x="1226.0" y="230.5" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.6" font-weight="700" fill="#0F172A">审计落盘</text>
+  <g transform="translate(76.0,291.0) scale(1.180)" fill="none" stroke="#2B5B9E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -9 -12 L 3 -12 L 9 -6 L 9 12 L -9 12 Z"/>
+    <path d="M 3 -12 L 3 -6 L 9 -6"/>
+    <line x1="-5" y1="-2" x2="5" y2="-2"/><line x1="-5" y1="2.5" x2="5" y2="2.5"/><line x1="-5" y1="7" x2="2.5" y2="7"/>
+  </g>
+  <line x1="90.0" y1="291.0" x2="103.0" y2="291.0" stroke="#475569" stroke-width="1.1" stroke-linecap="round" marker-end="url(#arrow-dark)"/>
+  <rect x="106.0" y="270.0" width="27.0" height="18.0" rx="3.0" ry="3.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+  <line x1="110.0" y1="276.0" x2="128.0" y2="276.0" stroke="#2B5B9E" stroke-width="1.1" stroke-linecap="round"/>
+  <line x1="110.0" y1="282.0" x2="123.0" y2="282.0" stroke="#CBD5E1" stroke-width="1.0" stroke-linecap="round"/>
+  <rect x="106.0" y="294.0" width="27.0" height="18.0" rx="3.0" ry="3.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+  <line x1="110.0" y1="300.0" x2="128.0" y2="300.0" stroke="#2B5B9E" stroke-width="1.1" stroke-linecap="round"/>
+  <line x1="110.0" y1="306.0" x2="123.0" y2="306.0" stroke="#CBD5E1" stroke-width="1.0" stroke-linecap="round"/>
+  <rect x="137.0" y="261.0" width="110.0" height="58.0" rx="5.0" ry="5.0" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.0"/>
+  <text x="143.0" y="278.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.4" font-weight="700" fill="#1B3A6B">model: X20DO9322</text>
+  <text x="143.0" y="294.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.3" font-weight="400" fill="#0F172A">ver: AS 4.12</text>
+  <text x="143.0" y="309.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.1" font-weight="400" fill="#64748B">anchor: p.42</text>
+  <g transform="translate(76.0,393.0) scale(1.180)" fill="none" stroke="#2B5B9E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -9 -12 L 3 -12 L 9 -6 L 9 12 L -9 12 Z"/>
+    <path d="M 3 -12 L 3 -6 L 9 -6"/>
+    <line x1="-5" y1="-2" x2="5" y2="-2"/><line x1="-5" y1="2.5" x2="5" y2="2.5"/><line x1="-5" y1="7" x2="2.5" y2="7"/>
+  </g>
+  <line x1="90.0" y1="393.0" x2="103.0" y2="393.0" stroke="#475569" stroke-width="1.1" stroke-linecap="round" marker-end="url(#arrow-dark)"/>
+  <rect x="106.0" y="372.0" width="27.0" height="18.0" rx="3.0" ry="3.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+  <line x1="110.0" y1="378.0" x2="128.0" y2="378.0" stroke="#2B5B9E" stroke-width="1.1" stroke-linecap="round"/>
+  <line x1="110.0" y1="384.0" x2="123.0" y2="384.0" stroke="#CBD5E1" stroke-width="1.0" stroke-linecap="round"/>
+  <rect x="106.0" y="396.0" width="27.0" height="18.0" rx="3.0" ry="3.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+  <line x1="110.0" y1="402.0" x2="128.0" y2="402.0" stroke="#2B5B9E" stroke-width="1.1" stroke-linecap="round"/>
+  <line x1="110.0" y1="408.0" x2="123.0" y2="408.0" stroke="#CBD5E1" stroke-width="1.0" stroke-linecap="round"/>
+  <rect x="137.0" y="363.0" width="110.0" height="58.0" rx="5.0" ry="5.0" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.0"/>
+  <text x="143.0" y="380.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.4" font-weight="700" fill="#1B3A6B">model: X20DO9321</text>
+  <text x="143.0" y="396.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.3" font-weight="400" fill="#0F172A">ver: AS 4.12</text>
+  <text x="143.0" y="411.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.1" font-weight="400" fill="#64748B">anchor: p.39</text>
+  <g transform="translate(76.0,495.0) scale(1.180)" fill="none" stroke="#2B5B9E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -9 -12 L 3 -12 L 9 -6 L 9 12 L -9 12 Z"/>
+    <path d="M 3 -12 L 3 -6 L 9 -6"/>
+    <line x1="-5" y1="-2" x2="5" y2="-2"/><line x1="-5" y1="2.5" x2="5" y2="2.5"/><line x1="-5" y1="7" x2="2.5" y2="7"/>
+  </g>
+  <line x1="90.0" y1="495.0" x2="103.0" y2="495.0" stroke="#475569" stroke-width="1.1" stroke-linecap="round" marker-end="url(#arrow-dark)"/>
+  <rect x="106.0" y="474.0" width="27.0" height="18.0" rx="3.0" ry="3.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+  <line x1="110.0" y1="480.0" x2="128.0" y2="480.0" stroke="#2B5B9E" stroke-width="1.1" stroke-linecap="round"/>
+  <line x1="110.0" y1="486.0" x2="123.0" y2="486.0" stroke="#CBD5E1" stroke-width="1.0" stroke-linecap="round"/>
+  <rect x="106.0" y="498.0" width="27.0" height="18.0" rx="3.0" ry="3.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+  <line x1="110.0" y1="504.0" x2="128.0" y2="504.0" stroke="#2B5B9E" stroke-width="1.1" stroke-linecap="round"/>
+  <line x1="110.0" y1="510.0" x2="123.0" y2="510.0" stroke="#CBD5E1" stroke-width="1.0" stroke-linecap="round"/>
+  <rect x="137.0" y="465.0" width="110.0" height="58.0" rx="5.0" ry="5.0" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.0"/>
+  <text x="143.0" y="482.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.4" font-weight="700" fill="#1B3A6B">model: SR-83</text>
+  <text x="143.0" y="498.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.3" font-weight="400" fill="#0F172A">ver: AS 4.12</text>
+  <text x="143.0" y="513.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.1" font-weight="400" fill="#64748B">anchor: p.108</text>
+  <circle cx="76.0" cy="554.0" r="1.5" fill="#94A3B8"/>
+  <circle cx="192.0" cy="554.0" r="1.5" fill="#94A3B8"/>
+  <circle cx="76.0" cy="563.0" r="1.5" fill="#94A3B8"/>
+  <circle cx="192.0" cy="563.0" r="1.5" fill="#94A3B8"/>
+  <circle cx="76.0" cy="572.0" r="1.5" fill="#94A3B8"/>
+  <circle cx="192.0" cy="572.0" r="1.5" fill="#94A3B8"/>
+  <g transform="translate(76.0,626.0) scale(1.180)" fill="none" stroke="#2B5B9E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -9 -12 L 3 -12 L 9 -6 L 9 12 L -9 12 Z"/>
+    <path d="M 3 -12 L 3 -6 L 9 -6"/>
+    <line x1="-5" y1="-2" x2="5" y2="-2"/><line x1="-5" y1="2.5" x2="5" y2="2.5"/><line x1="-5" y1="7" x2="2.5" y2="7"/>
+  </g>
+  <line x1="90.0" y1="626.0" x2="103.0" y2="626.0" stroke="#475569" stroke-width="1.1" stroke-linecap="round" marker-end="url(#arrow-dark)"/>
+  <rect x="106.0" y="605.0" width="27.0" height="18.0" rx="3.0" ry="3.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+  <line x1="110.0" y1="611.0" x2="128.0" y2="611.0" stroke="#2B5B9E" stroke-width="1.1" stroke-linecap="round"/>
+  <line x1="110.0" y1="617.0" x2="123.0" y2="617.0" stroke="#CBD5E1" stroke-width="1.0" stroke-linecap="round"/>
+  <rect x="106.0" y="629.0" width="27.0" height="18.0" rx="3.0" ry="3.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
+  <line x1="110.0" y1="635.0" x2="128.0" y2="635.0" stroke="#2B5B9E" stroke-width="1.1" stroke-linecap="round"/>
+  <line x1="110.0" y1="641.0" x2="123.0" y2="641.0" stroke="#CBD5E1" stroke-width="1.0" stroke-linecap="round"/>
+  <rect x="137.0" y="597.0" width="110.0" height="58.0" rx="5.0" ry="5.0" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.0"/>
+  <text x="143.0" y="614.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.4" font-weight="700" fill="#1B3A6B">type: 接线原图</text>
+  <text x="143.0" y="630.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.3" font-weight="400" fill="#0F172A">ver: AS 4.12</text>
+  <text x="143.0" y="645.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.1" font-weight="400" fill="#64748B">anchor: fig.4</text>
+  <rect x="288.0" y="274.0" width="162.0" height="192.0" rx="8.0" ry="8.0" fill="#FFFFFF" stroke="#2B5B9E" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="369.0" y="297.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#2B5B9E">查询示例</text>
+  <rect x="299.0" y="313.0" width="140.0" height="35.0" rx="6.0" ry="6.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="369.0" y="335.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">X20DO9322 极性</text>
+  <rect x="299.0" y="361.0" width="140.0" height="35.0" rx="6.0" ry="6.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="369.0" y="383.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">SR-83 缓存</text>
+  <rect x="299.0" y="409.0" width="140.0" height="35.0" rx="6.0" ry="6.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="369.0" y="431.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">引脚接线图</text>
+  <line x1="369.0" y1="472.0" x2="369.0" y2="504.0" stroke="#0F172A" stroke-width="1.3" stroke-linecap="round" marker-end="url(#arrow-dark)"/>
+  <text x="369.0" y="526.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="700" fill="#1B3A6B">Embeddings</text>
+  <rect x="289.0" y="538.0" width="160.0" height="38.0" rx="6.0" ry="6.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+  <rect x="299.0" y="548.5" width="16.5" height="16.5" rx="3.0" ry="3.0" fill="#1B3A6B" stroke="none"/>
+  <rect x="321.5" y="548.5" width="16.5" height="16.5" rx="3.0" ry="3.0" fill="#2B5B9E" stroke="none"/>
+  <rect x="344.0" y="548.5" width="16.5" height="16.5" rx="3.0" ry="3.0" fill="#4A78C2" stroke="none"/>
+  <rect x="366.5" y="548.5" width="16.5" height="16.5" rx="3.0" ry="3.0" fill="#8EB2E5" stroke="none"/>
+  <rect x="389.0" y="548.5" width="16.5" height="16.5" rx="3.0" ry="3.0" fill="#DCE8F7" stroke="none"/>
+  <circle cx="419.0" cy="557.0" r="1.5" fill="#94A3B8"/>
+  <circle cx="425.5" cy="557.0" r="1.5" fill="#94A3B8"/>
+  <circle cx="432.0" cy="557.0" r="1.5" fill="#94A3B8"/>
+  <rect x="296.0" y="598.0" width="146.0" height="29.0" rx="14.5" ry="14.5" fill="#EEF3FA" stroke="#2B5B9E" stroke-width="1.0"/>
+  <text x="369.0" y="617.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.0" font-weight="700" fill="#1B3A6B">整页无拆块</text>
+  <text x="369.0" y="649.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="400" fill="#64748B">稠密向量 + BM25 稀疏双路</text>
+  <text x="369.0" y="666.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="400" fill="#64748B">保留完整参数表与上下文</text>
+  <rect x="494.0" y="252.0" width="182.0" height="26.0" rx="5.0" ry="5.0" fill="#EFF9F7" stroke="#BCE3DD" stroke-width="1.0"/>
+  <text x="585.0" y="268.5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#1F736B">allow_plc_write = false</text>
+  <text x="497.0" y="329.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#1B3A6B">1</text>
+  <rect x="509.0" y="290.0" width="168.0" height="70.0" rx="7.0" ry="7.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+  <g transform="translate(526.0,325.0) scale(0.880)" fill="none" stroke="#2B5B9E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -9 -12 L 3 -12 L 9 -6 L 9 12 L -9 12 Z"/>
+    <path d="M 3 -12 L 3 -6 L 9 -6"/>
+    <line x1="-5" y1="-2" x2="5" y2="-2"/><line x1="-5" y1="2.5" x2="5" y2="2.5"/><line x1="-5" y1="7" x2="2.5" y2="7"/>
+  </g>
+  <text x="541.0" y="311.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.0" font-weight="700" fill="#0F172A">HF-01 行级表槽对齐</text>
+  <text x="541.0" y="329.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.3" font-weight="400" fill="#475569">X20DO9322 · 源型 24V</text>
+  <text x="541.0" y="346.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2B5B9E">anchor: p.42#T2</text>
+  <text x="497.0" y="411.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#1B3A6B">2</text>
+  <rect x="509.0" y="372.0" width="168.0" height="70.0" rx="7.0" ry="7.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+  <g transform="translate(526.0,407.0) scale(0.880)" fill="none" stroke="#2B5B9E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -9 -12 L 3 -12 L 9 -6 L 9 12 L -9 12 Z"/>
+    <path d="M 3 -12 L 3 -6 L 9 -6"/>
+    <line x1="-5" y1="-2" x2="5" y2="-2"/><line x1="-5" y1="2.5" x2="5" y2="2.5"/><line x1="-5" y1="7" x2="2.5" y2="7"/>
+  </g>
+  <text x="541.0" y="393.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.0" font-weight="700" fill="#0F172A">HF-01 行级表槽对齐</text>
+  <text x="541.0" y="411.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.3" font-weight="400" fill="#475569">额定电压 24 VDC</text>
+  <text x="541.0" y="428.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2B5B9E">anchor: p.42#T3</text>
+  <text x="497.0" y="493.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#1B3A6B">3</text>
+  <rect x="509.0" y="454.0" width="168.0" height="70.0" rx="7.0" ry="7.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+  <g transform="translate(526.0,489.0) scale(0.880)" fill="none" stroke="#2B5B9E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -9 -12 L 3 -12 L 9 -6 L 9 12 L -9 12 Z"/>
+    <path d="M 3 -12 L 3 -6 L 9 -6"/>
+    <line x1="-5" y1="-2" x2="5" y2="-2"/><line x1="-5" y1="2.5" x2="5" y2="2.5"/><line x1="-5" y1="7" x2="2.5" y2="7"/>
+  </g>
+  <text x="541.0" y="475.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.0" font-weight="700" fill="#0F172A">HF-04 过滤目录页</text>
+  <text x="541.0" y="493.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.3" font-weight="400" fill="#475569">剔除 TOC / 索引噪声</text>
+  <text x="541.0" y="510.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#64748B">status: pruned</text>
+  <text x="497.0" y="627.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.2" font-weight="700" fill="#1B3A6B">k</text>
+  <rect x="509.0" y="588.0" width="168.0" height="70.0" rx="7.0" ry="7.0" fill="#EFF9F7" stroke="#BCE3DD" stroke-width="1.1"/>
+  <g transform="translate(526.0,623.0) scale(0.880)" fill="none" stroke="#2A8C82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -9 -12 L 3 -12 L 9 -6 L 9 12 L -9 12 Z"/>
+    <path d="M 3 -12 L 3 -6 L 9 -6"/>
+    <line x1="-5" y1="-2" x2="5" y2="-2"/><line x1="-5" y1="2.5" x2="5" y2="2.5"/><line x1="-5" y1="7" x2="2.5" y2="7"/>
+  </g>
+  <text x="541.0" y="609.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.0" font-weight="700" fill="#0F172A">L1 协议只读约束</text>
+  <text x="541.0" y="627.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.3" font-weight="400" fill="#475569">allow_plc_write=false</text>
+  <text x="541.0" y="644.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="8.6" font-weight="600" fill="#1F736B">禁止写 PLC (403)</text>
+  <circle cx="590.0" cy="546.0" r="1.6" fill="#94A3B8"/>
+  <circle cx="590.0" cy="556.0" r="1.6" fill="#94A3B8"/>
+  <circle cx="590.0" cy="566.0" r="1.6" fill="#94A3B8"/>
+  <rect x="718.0" y="252.0" width="194.0" height="28.0" rx="7.0" ry="7.0" fill="#EEF3FA" stroke="#2B5B9E" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="815.0" y="270.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#1B3A6B">L2 = LettuceDetect (8K)</text>
+  <rect x="718.0" y="294.0" width="194.0" height="86.0" rx="7.0" ry="7.0" fill="#EFF9F7" stroke="#BCE3DD" stroke-width="1.15"/>
+  <g transform="translate(735.0,337.0) scale(0.880)" fill="none" stroke="#2A8C82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -9 -12 L 3 -12 L 9 -6 L 9 12 L -9 12 Z"/>
+    <path d="M 3 -12 L 3 -6 L 9 -6"/>
+    <line x1="-5" y1="-2" x2="5" y2="-2"/><line x1="-5" y1="2.5" x2="5" y2="2.5"/><line x1="-5" y1="7" x2="2.5" y2="7"/>
+  </g>
+  <text x="750.0" y="327.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.1" font-weight="700" fill="#0F172A">X20DO9322 源型输出</text>
+  <text x="750.0" y="348.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#475569">跨度命中 · p.42#T2</text>
+  <text x="892.0" y="324.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#1F736B">0.94</text>
+  <path d="M 886.7,350.4 L 890.8,354.8 L 897.9,345.2" fill="none" stroke="#2A8C82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="718.0" y="392.0" width="194.0" height="86.0" rx="7.0" ry="7.0" fill="#EFF9F7" stroke="#BCE3DD" stroke-width="1.15"/>
+  <g transform="translate(735.0,435.0) scale(0.880)" fill="none" stroke="#2A8C82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -9 -12 L 3 -12 L 9 -6 L 9 12 L -9 12 Z"/>
+    <path d="M 3 -12 L 3 -6 L 9 -6"/>
+    <line x1="-5" y1="-2" x2="5" y2="-2"/><line x1="-5" y1="2.5" x2="5" y2="2.5"/><line x1="-5" y1="7" x2="2.5" y2="7"/>
+  </g>
+  <text x="750.0" y="425.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.1" font-weight="700" fill="#0F172A">24 VDC 额定电压</text>
+  <text x="750.0" y="446.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#475569">跨度命中 · p.42#T3</text>
+  <text x="892.0" y="422.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#1F736B">0.88</text>
+  <path d="M 886.7,448.4 L 890.8,452.8 L 897.9,443.2" fill="none" stroke="#2A8C82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="718.0" y="490.0" width="194.0" height="86.0" rx="7.0" ry="7.0" fill="#FFF8F8" stroke="#E5B8B8" stroke-width="1.15"/>
+  <g transform="translate(735.0,533.0) scale(0.880)" fill="none" stroke="#C94A4A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -9 -12 L 3 -12 L 9 -6 L 9 12 L -9 12 Z"/>
+    <path d="M 3 -12 L 3 -6 L 9 -6"/>
+    <line x1="-5" y1="-2" x2="5" y2="-2"/><line x1="-5" y1="2.5" x2="5" y2="2.5"/><line x1="-5" y1="7" x2="2.5" y2="7"/>
+  </g>
+  <text x="750.0" y="523.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.1" font-weight="700" fill="#0F172A">X20DO9321 汇型混用</text>
+  <text x="750.0" y="544.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#475569">同壳兄弟型号串台</text>
+  <text x="892.0" y="520.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#C94A4A">0.18</text>
+  <line x1="887.3" y1="541.3" x2="896.7" y2="550.7" stroke="#C94A4A" stroke-width="2.1" stroke-linecap="round"/>
+  <line x1="896.7" y1="541.3" x2="887.3" y2="550.7" stroke="#C94A4A" stroke-width="2.1" stroke-linecap="round"/>
+  <rect x="718.0" y="588.0" width="194.0" height="86.0" rx="7.0" ry="7.0" fill="#FFFFFF" stroke="#2B5B9E" stroke-width="1.15" stroke-dasharray="4,3"/>
+  <g transform="translate(736.0,619.0) scale(0.660)" fill="none" stroke="#2B5B9E" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-8" y="-8" width="16" height="16" rx="2"/>
+    <rect x="-3.5" y="-3.5" width="7" height="7" rx="1"/>
+    <line x1="-14" y1="-4" x2="-8" y2="-4"/><line x1="-14" y1="4" x2="-8" y2="4"/>
+    <line x1="8" y1="-4" x2="14" y2="-4"/><line x1="8" y1="4" x2="14" y2="4"/>
+    <line x1="-4" y1="-14" x2="-4" y2="-8"/><line x1="4" y1="-14" x2="4" y2="-8"/>
+    <line x1="-4" y1="8" x2="-4" y2="14"/><line x1="4" y1="8" x2="4" y2="14"/>
+  </g>
+  <text x="752.0" y="614.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.1" font-weight="700" fill="#0F172A">非原文数字 / 图像</text>
+  <text x="752.0" y="632.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.0" font-weight="400" fill="#475569">派生数值或接线原图</text>
+  <rect x="730.0" y="643.0" width="122.0" height="22.0" rx="11.0" ry="11.0" fill="#EEF3FA" stroke="#2B5B9E" stroke-width="0.95" stroke-dasharray="3,2"/>
+  <text x="791.0" y="657.5" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="700" fill="#1B3A6B">D1-1 强升 L3</text>
+  <line x1="856.0" y1="654.0" x2="906.0" y2="654.0" stroke="#2B5B9E" stroke-width="1.35" stroke-linecap="round" stroke-dasharray="3,2" marker-end="url(#arrow-blue-sm)"/>
+  <rect x="954.0" y="262.0" width="200.0" height="218.0" rx="8.0" ry="8.0" fill="#F8FAFC" stroke="#2A8C82" stroke-width="1.4"/>
+  <text x="964.0" y="287.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="9.4" font-weight="700" fill="#1B3A6B">{</text>
+  <text x="973.0" y="311.4" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.6"><tspan fill="#2B5B9E" font-weight="600">&quot;entity&quot;: </tspan><tspan fill="#0F172A" font-weight="700">&quot;X20DO9322&quot;,</tspan></text>
+  <text x="973.0" y="335.8" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.6"><tspan fill="#2B5B9E" font-weight="600">&quot;claim_unit&quot;: </tspan><tspan fill="#0F172A" font-weight="700">&quot;Source 24V&quot;,</tspan></text>
+  <text x="973.0" y="360.2" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.6"><tspan fill="#2B5B9E" font-weight="600">&quot;l2_span&quot;: </tspan><tspan fill="#1F736B" font-weight="700">&quot;Entailed&quot;,</tspan></text>
+  <text x="973.0" y="384.6" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.6"><tspan fill="#2B5B9E" font-weight="600">&quot;z3_check&quot;: </tspan><tspan fill="#1F736B" font-weight="700">&quot;SAT (0 conflict)&quot;,</tspan></text>
+  <text x="973.0" y="409.0" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.6"><tspan fill="#2B5B9E" font-weight="600">&quot;plc_write&quot;: </tspan><tspan fill="#1F736B" font-weight="700">false,</tspan></text>
+  <text x="973.0" y="433.4" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="8.6"><tspan fill="#2B5B9E" font-weight="600">&quot;verdict&quot;: </tspan><tspan fill="#1F736B" font-weight="700">&quot;ANSWER&quot;</tspan></text>
+  <text x="964.0" y="457.8" text-anchor="start" font-family="Consolas, 'Courier New', monospace" font-size="9.4" font-weight="700" fill="#1B3A6B">}</text>
+  <line x1="960.0" y1="546.0" x2="1026.0" y2="546.0" stroke="#E2E8F0" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="1082.0" y1="546.0" x2="1148.0" y2="546.0" stroke="#E2E8F0" stroke-width="1.2" stroke-linecap="round"/>
+  <g transform="translate(1054.0,546.0) scale(1.420)" fill="none" stroke="#2A8C82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 0 -14.5 L 12 -10 L 12 0.5 C 12 8.2 6.8 12.8 0 15.2 C -6.8 12.8 -12 8.2 -12 0.5 L -12 -10 Z"/>
+    <polyline points="-5.2,0.5 -1.5,4.5 5.8,-3.8" stroke-width="2.0"/>
+  </g>
+  <rect x="956.0" y="596.0" width="196.0" height="82.0" rx="7.0" ry="7.0" fill="#EFF9F7" stroke="#BCE3DD" stroke-width="1.05"/>
+  <text x="1054.0" y="620.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.0" font-weight="700" fill="#1F736B">Policy 2B-1 零红线门控</text>
+  <text x="1054.0" y="642.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.3" font-weight="600" fill="#0F172A">任一核心单元无据即拒答</text>
+  <text x="1054.0" y="663.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.2" font-weight="400" fill="#475569">Z3 数学满足 · 原生视觉复核</text>
+  <text x="1285.0" y="262.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.4" font-weight="700" fill="#64748B">单元核验清单</text>
+  <rect x="1196.0" y="272.0" width="178.0" height="90.0" rx="6.0" ry="6.0" fill="#FFFFFF" stroke="#BCE3DD" stroke-width="1.15"/>
+  <line x1="1196.0" y1="302.0" x2="1374.0" y2="302.0" stroke="#E2E8F0" stroke-width="1.0" stroke-linecap="round"/>
+  <line x1="1196.0" y1="332.0" x2="1374.0" y2="332.0" stroke="#E2E8F0" stroke-width="1.0" stroke-linecap="round"/>
+  <circle cx="1210.0" cy="287.0" r="5.2" fill="#E8F6F4" stroke="#2A8C82" stroke-width="1.1"/>
+  <circle cx="1210.0" cy="287.0" r="1.8" fill="#2A8C82"/>
+  <text x="1222.0" y="290.8" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.0" font-weight="600" fill="#0F172A">Unit 1 · 极性</text>
+  <path d="M 1353.6,287.3 L 1357.0,290.9 L 1362.9,283.1" fill="none" stroke="#2A8C82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1210.0" cy="317.0" r="5.2" fill="#E8F6F4" stroke="#2A8C82" stroke-width="1.1"/>
+  <circle cx="1210.0" cy="317.0" r="1.8" fill="#2A8C82"/>
+  <text x="1222.0" y="320.8" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.0" font-weight="600" fill="#0F172A">Unit 2 · 电压</text>
+  <path d="M 1353.6,317.3 L 1357.0,320.9 L 1362.9,313.1" fill="none" stroke="#2A8C82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1210.0" cy="347.0" r="5.2" fill="#E8F6F4" stroke="#2A8C82" stroke-width="1.1"/>
+  <circle cx="1210.0" cy="347.0" r="1.8" fill="#2A8C82"/>
+  <text x="1222.0" y="350.8" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.0" font-weight="600" fill="#0F172A">Redline 计数</text>
+  <text x="1358.0" y="351.2" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1F736B">0</text>
+  <line x1="1285.0" y1="366.0" x2="1285.0" y2="390.0" stroke="#0F172A" stroke-width="1.3" stroke-linecap="round" marker-end="url(#arrow-dark)"/>
+  <rect x="1196.0" y="395.0" width="178.0" height="106.0" rx="7.0" ry="7.0" fill="#F8FAFC" stroke="#2B5B9E" stroke-width="1.2"/>
+  <text x="1285.0" y="416.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="11.3" font-weight="700" fill="#1B3A6B">Proof Receipt</text>
+  <text x="1285.0" y="433.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.1" font-weight="400" fill="#64748B">证据链与审计指纹向量</text>
+  <rect x="1208.0" y="446.0" width="19.5" height="19.5" rx="3.0" ry="3.0" fill="#1B3A6B" stroke="none"/>
+  <rect x="1234.2" y="446.0" width="19.5" height="19.5" rx="3.0" ry="3.0" fill="#2B5B9E" stroke="none"/>
+  <rect x="1260.4" y="446.0" width="19.5" height="19.5" rx="3.0" ry="3.0" fill="#4A78C2" stroke="none"/>
+  <rect x="1286.6" y="446.0" width="19.5" height="19.5" rx="3.0" ry="3.0" fill="#2A8C82" stroke="none"/>
+  <rect x="1312.8" y="446.0" width="19.5" height="19.5" rx="3.0" ry="3.0" fill="#7AC4BC" stroke="none"/>
+  <rect x="1339.0" y="446.0" width="19.5" height="19.5" rx="3.0" ry="3.0" fill="#E8F6F4" stroke="#2A8C82" stroke-width="0.8"/>
+  <text x="1285.0" y="485.0" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="8.4" font-weight="400" fill="#64748B">sha256 · anchor · z3_sat</text>
+  <rect x="1196.0" y="520.0" width="178.0" height="158.0" rx="7.0" ry="7.0" fill="#EFF9F7" stroke="#BCE3DD" stroke-width="1.2"/>
+  <text x="1285.0" y="542.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.6" font-weight="700" fill="#1F736B">安全与运行边界</text>
+  <line x1="1208.0" y1="611.0" x2="1362.0" y2="611.0" stroke="#BCE3DD" stroke-width="0.9" stroke-linecap="round"/>
+  <line x1="1285.0" y1="554.0" x2="1285.0" y2="666.0" stroke="#BCE3DD" stroke-width="0.9" stroke-linecap="round"/>
+  <g transform="translate(1242.3,574.0) scale(0.800)" fill="none" stroke="#2A8C82" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 0 -14.5 L 12 -10 L 12 0.5 C 12 8.2 6.8 12.8 0 15.2 C -6.8 12.8 -12 8.2 -12 0.5 L -12 -10 Z"/>
+    <polyline points="-5.2,0.5 -1.5,4.5 5.8,-3.8" stroke-width="2.0"/>
+  </g>
+  <text x="1242.3" y="601.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="700" fill="#1F736B">0 红线</text>
+  <g transform="translate(1327.7,574.0) scale(0.800)" fill="none" stroke="#2B5B9E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -3 3 L -6.5 6.5 A 4.8 4.8 0 0 1 -13.3 -0.3 L -8.5 -5.1 A 4.8 4.8 0 0 1 -1.7 -5.1"/>
+    <path d="M 3 -3 L 6.5 -6.5 A 4.8 4.8 0 0 1 13.3 0.3 L 8.5 5.1 A 4.8 4.8 0 0 1 1.7 5.1"/>
+    <line x1="-4" y1="4" x2="4" y2="-4"/>
+  </g>
+  <text x="1327.7" y="601.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="600" fill="#0F172A">可追溯</text>
+  <g transform="translate(1242.3,634.0) scale(0.800)" fill="none" stroke="#2B5B9E" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-8.5" y="-8.5" width="17" height="17" rx="2"/>
+    <rect x="-4" y="-4" width="8" height="8" rx="1" fill="#DCE8F7"/>
+    <line x1="-4" y1="-13" x2="-4" y2="-8.5"/><line x1="4" y1="-13" x2="4" y2="-8.5"/>
+    <line x1="-4" y1="8.5" x2="-4" y2="13"/><line x1="4" y1="8.5" x2="4" y2="13"/>
+    <line x1="-13" y1="-4" x2="-8.5" y2="-4"/><line x1="-13" y1="4" x2="-8.5" y2="4"/>
+    <line x1="8.5" y1="-4" x2="13" y2="-4"/><line x1="8.5" y1="4" x2="13" y2="4"/>
+  </g>
+  <text x="1242.3" y="661.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="600" fill="#0F172A">单卡 19.09G</text>
+  <g transform="translate(1327.7,634.0) scale(0.800)" fill="none" stroke="#2A8C82" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-10" y="-2" width="20" height="14" rx="2.5"/>
+    <path d="M -6 -2 L -6 -7 A 6 6 0 0 1 6 -7 L 6 -2"/>
+    <circle cx="0" cy="4.2" r="1.7" fill="#2A8C82" stroke="none"/>
+    <line x1="0" y1="5.8" x2="0" y2="8.8"/>
+  </g>
+  <text x="1327.7" y="661.0" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="9.6" font-weight="700" fill="#1F736B">离线只读</text>
+  <line x1="36.0" y1="739.0" x2="1404.0" y2="739.0" stroke="#E2E8F0" stroke-width="1.0" stroke-linecap="round"/>
+  <text x="36.0" y="759.0" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.5" font-weight="400" fill="#64748B">物理实例依据：B&amp;R X20 手册 X20DO9322（源型 24V / Source 24V）与 X20DO9321（汇型 / Sink）同壳兄弟型号防串台验证</text>
+  <text x="1404.0" y="759.0" text-anchor="end" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="10.5" font-weight="400" fill="#64748B">矢量规格：100% Pure Vector SVG · 零外部依赖</text>
+</svg>
